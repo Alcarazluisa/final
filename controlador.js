@@ -8,10 +8,17 @@ boton.addEventListener("click",function(evento){
     let cajacontraseña=document.getElementById("cajacontraseña")
 
     let datosDelFormulario={
-        usuario:cajaUsuario.value
-        correo:cajaCorreo.value
-        cuidad:cajaCiudad.value
-        telefono:cajaTelefono.value
-        contraseña:cajaContraseña.value
+        usuario:cajaUsuario.value,
+        correo:cajaCorreo.value,
+        cuidad:cajaCiudad.value,
+        telefono:cajaTelefono.value,
+        contraseña:cajaContraseña.value,
     }
+
+    Swal.fire({
+  title: "Bienvenido!",
+  text: "Has sido registrado",
+  icon: "Ok"
+});
+
 })
